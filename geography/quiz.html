@@ -360,7 +360,7 @@ html,body { height:100%; overflow:hidden; font-family:'Segoe UI',system-ui,sans-
 <div class="nav-backdrop2" id="navBackdrop2"></div>
 <div class="nav-drawer" id="navDrawer">
   <div class="nav-drawer-title">Z's Game Center</div>
-  <a class="nav-item" href="index.html"><span class="nav-item-icon">🏠</span>Home</a>
+  <a class="nav-item" href="../index.html"><span class="nav-item-icon">🏠</span>Home</a>
   <a class="nav-item" href="worldcards.html"><span class="nav-item-icon">🃏</span>World Cards</a>
   <a class="nav-item nav-active" href="quiz.html"><span class="nav-item-icon">🧠</span>World Quiz</a>
   <a class="nav-item" href="borders.html"><span class="nav-item-icon">🗺️</span>Borders</a>
@@ -374,7 +374,7 @@ html,body { height:100%; overflow:hidden; font-family:'Segoe UI',system-ui,sans-
 
   <!-- ── LEFT PANEL ───────────────────── -->
   <aside class="lpanel">
-    <a class="back-link" href="index.html">
+    <a class="back-link" href="../index.html">
       <span class="arrow">←</span> Game Center
     </a>
 
@@ -521,7 +521,7 @@ html,body { height:100%; overflow:hidden; font-family:'Segoe UI',system-ui,sans-
   </main>
 </div>
 
-<script src="game-data.js"></script>
+<script src="../game-data.js"></script>
 <script>
 // ══════════════════════════════════════════════════
 // STAR BACKGROUND
@@ -857,7 +857,7 @@ function renderShow(show,c){
   area.innerHTML='';
   if(show==='flag'){
     const img = document.createElement('img');
-    img.src  = `countries/${c.folder}/flag.png`;
+    img.src  = `../countries/${c.folder}/flag.png`;
     img.alt  = `Flag of ${c.name}`;
     img.className='flag-img';
     area.appendChild(img);
